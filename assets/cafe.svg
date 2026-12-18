@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 44" width="560" height="44" role="img" aria-label="Nível de cafeína: 100%">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.l{font-size:14px;fill:#EAF0FA}.f{animation:fill 3.5s ease-out infinite}@keyframes fill{0%{width:0}60%,100%{width:380px}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.pk{opacity:1!important}}</style>
+<defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#8A5A34"/><stop offset="1" stop-color="#F2B84B"/></linearGradient></defs>
+<text x="0" y="27" class="l">☕ cafeína</text>
+<rect x="105" y="12" width="380" height="20" rx="10" fill="#16203A" stroke="#2C3E66" stroke-width="1.5"/>
+<rect class="f" x="105" y="12" width="380" height="20" rx="10" fill="url(#cg)"/>
+<text x="500" y="27" class="l">100%</text></svg>

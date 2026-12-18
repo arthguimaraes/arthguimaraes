@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 200" width="440" height="200" role="img" aria-label="Marilda Joias">
+<defs><linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141D38"/><stop offset="1" stop-color="#1D1646"/></linearGradient>
+<radialGradient id="o" cx="1" cy="0" r=".9"><stop offset="0" stop-color="#F2B84B" stop-opacity=".28"/><stop offset="1" stop-color="#F2B84B" stop-opacity="0"/></radialGradient></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.n{font-size:19px;font-weight:700;fill:#EAF0FA}.d{font-size:13.5px;fill:#93A6C6}.t{font-size:12px;fill:#F2B84B}.r{font-size:12px;fill:#F2B84B;opacity:.85}
+.b{animation:bar 4s ease-in-out infinite}@keyframes bar{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){*{animation:none!important}.pk{opacity:1!important}}</style>
+<rect x="1.5" y="1.5" width="437" height="197" rx="14" fill="url(#c)" stroke="#2C3E66" stroke-width="1.5"/>
+<rect x="1.5" y="1.5" width="437" height="197" rx="14" fill="url(#o)"/>
+<rect class="b" x="1.5" y="24" width="5" height="40" rx="2.5" fill="#F2B84B"/>
+<text x="30" y="46" class="n">💎 Marilda Joias</text>
+<text x="30" y="68" class="r">marildaJoias-business-management</text>
+<text x="30" y="92" class="d">Sistema de gestão comercial para uma loja de joias</text><text x="30" y="113" class="d">e óculos de sol.</text><g transform="translate(30,148)"><rect width="72" height="26" rx="13" fill="#F2B84B" fill-opacity=".14" stroke="#F2B84B" stroke-opacity=".6"/><text x="36.0" y="17" class="t" text-anchor="middle">gestão</text></g><g transform="translate(110,148)"><rect width="72" height="26" rx="13" fill="#F2B84B" fill-opacity=".14" stroke="#F2B84B" stroke-opacity=".6"/><text x="36.0" y="17" class="t" text-anchor="middle">vendas</text></g><g transform="translate(190,148)"><rect width="80" height="26" rx="13" fill="#F2B84B" fill-opacity=".14" stroke="#F2B84B" stroke-opacity=".6"/><text x="40.0" y="17" class="t" text-anchor="middle">estoque</text></g>
+</svg>

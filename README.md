@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Arthur, estudante de Engenharia da Computação" width="100%">
+<img src="assets/banner.svg" alt="Hi Dev! Arthur, estudante de Engenharia da Computação" width="100%">
 
 <br>
 
@@ -10,7 +10,13 @@
 
 ## Sobre mim
 
-Estudo Engenharia da Computação e me interesso principalmente por **arquitetura de processadores** e **desenvolvimento backend**. Gosto de aprender fazendo: quase tudo que sei veio de projetos pequenos que cresceram.
+Estudo Engenharia da Computação e me interesso principalmente por **arquitetura de processadores** e **desenvolvimento backend**. Aprendo fazendo: quase tudo que sei veio de projetos pequenos que cresceram.
+
+Sou viciado em café. Se o código compilou de primeira, foi a terceira xícara.
+
+<div align="center">
+  <img src="assets/cafe.svg" alt="Nível de cafeína: 100%">
+</div>
 
 ## Stack
 
@@ -24,17 +30,24 @@ Estudo Engenharia da Computação e me interesso principalmente por **arquitetur
   <tr>
     <td>
       <a href="https://github.com/arthguimaraes/marildaJoias-business-management">
-        <img src="assets/card-marildaJoias-business-management.svg" alt="marildaJoias-business-management" width="340">
+        <img src="assets/card-marilda.svg" alt="Marilda Joias" width="440">
       </a>
     </td>
     <td>
-      <a href="https://github.com/arthguimaraes/praticing-python">
-        <img src="assets/card-praticing-python.svg" alt="praticing-python" width="340">
+      <a href="https://github.com/arthguimaraes/mydiet---mytreino">
+        <img src="assets/card-mydiet.svg" alt="MyDiet e MyTreino" width="440">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/arthguimaraes/app-tecnocheck">
+        <img src="assets/card-tecnocheck.svg" alt="TecnoCheck" width="440">
       </a>
     </td>
     <td>
-      <a href="https://github.com/arthguimaraes/numero-secreto">
-        <img src="assets/card-numero-secreto.svg" alt="numero-secreto" width="340">
+      <a href="https://github.com/arthguimaraes/app-sinapse">
+        <img src="assets/card-sinapse.svg" alt="Sinapse" width="440">
       </a>
     </td>
   </tr>
